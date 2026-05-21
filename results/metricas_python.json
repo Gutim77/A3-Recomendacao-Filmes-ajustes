@@ -1,0 +1,8 @@
+{
+  "precision_at_10": 0.0343,
+  "recall_at_10": 0.0291,
+  "f1_at_10": 0.0315,
+  "hit_rate_at_10": 0.2643,
+  "coverage": 0.1735,
+  "usuarios_avaliados": 594
+}

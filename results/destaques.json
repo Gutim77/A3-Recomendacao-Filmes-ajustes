@@ -1,0 +1,134 @@
+{
+    "top_generos_gerais": [
+        {
+            "genre": "Drama",
+            "count": 21757,
+            "percentual": 13.74
+        },
+        {
+            "genre": "Comedy",
+            "count": 20980,
+            "percentual": 13.25
+        },
+        {
+            "genre": "Action",
+            "count": 19119,
+            "percentual": 12.07
+        },
+        {
+            "genre": "Adventure",
+            "count": 15706,
+            "percentual": 9.92
+        },
+        {
+            "genre": "Thriller",
+            "count": 15553,
+            "percentual": 9.82
+        },
+        {
+            "genre": "Sci-Fi",
+            "count": 11316,
+            "percentual": 7.14
+        }
+    ],
+    "filmes_mais_avaliados": [
+        {
+            "movie_id": 356,
+            "title": "Forrest Gump (1994)",
+            "year": 1994,
+            "genres": "Comedy, Drama, Romance, War",
+            "total_ratings": 280,
+            "avg_rating": 4.125
+        },
+        {
+            "movie_id": 318,
+            "title": "Shawshank Redemption, The (1994)",
+            "year": 1994,
+            "genres": "Crime, Drama",
+            "total_ratings": 255,
+            "avg_rating": 4.4059
+        },
+        {
+            "movie_id": 296,
+            "title": "Pulp Fiction (1994)",
+            "year": 1994,
+            "genres": "Comedy, Crime, Drama, Thriller",
+            "total_ratings": 249,
+            "avg_rating": 4.1908
+        },
+        {
+            "movie_id": 2571,
+            "title": "Matrix, The (1999)",
+            "year": 1999,
+            "genres": "Action, Sci-Fi, Thriller",
+            "total_ratings": 226,
+            "avg_rating": 4.2345
+        },
+        {
+            "movie_id": 593,
+            "title": "Silence of the Lambs, The (1991)",
+            "year": 1991,
+            "genres": "Crime, Horror, Thriller",
+            "total_ratings": 226,
+            "avg_rating": 4.1527
+        },
+        {
+            "movie_id": 260,
+            "title": "Star Wars: Episode IV - A New Hope (1977)",
+            "year": 1977,
+            "genres": "Action, Adventure, Sci-Fi",
+            "total_ratings": 206,
+            "avg_rating": 4.2403
+        }
+    ],
+    "filmes_melhor_avaliados_populares": [
+        {
+            "movie_id": 318,
+            "title": "Shawshank Redemption, The (1994)",
+            "year": 1994,
+            "genres": "Crime, Drama",
+            "total_ratings": 255,
+            "avg_rating": 4.4059
+        },
+        {
+            "movie_id": 904,
+            "title": "Rear Window (1954)",
+            "year": 1954,
+            "genres": "Mystery, Thriller",
+            "total_ratings": 66,
+            "avg_rating": 4.3106
+        },
+        {
+            "movie_id": 2959,
+            "title": "Fight Club (1999)",
+            "year": 1999,
+            "genres": "Action, Crime, Drama, Thriller",
+            "total_ratings": 180,
+            "avg_rating": 4.3056
+        },
+        {
+            "movie_id": 1197,
+            "title": "Princess Bride, The (1987)",
+            "year": 1987,
+            "genres": "Action, Adventure, Comedy, Fantasy, Romance",
+            "total_ratings": 113,
+            "avg_rating": 4.3009
+        },
+        {
+            "movie_id": 1221,
+            "title": "Godfather: Part II, The (1974)",
+            "year": 1974,
+            "genres": "Crime, Drama",
+            "total_ratings": 102,
+            "avg_rating": 4.299
+        },
+        {
+            "movie_id": 1213,
+            "title": "Goodfellas (1990)",
+            "year": 1990,
+            "genres": "Crime, Drama",
+            "total_ratings": 102,
+            "avg_rating": 4.2794
+        }
+    ]
+}

@@ -1,0 +1,317 @@
+{
+  "user_id": 1,
+  "user": {
+    "cluster": 1,
+    "stats": {
+      "train_count": 145,
+      "test_count": 36,
+      "train_average": 4.4138,
+      "relevant_test_count": 31
+    },
+    "top_generos": [
+      "Children",
+      "Musical",
+      "Animation",
+      "War",
+      "Western"
+    ],
+    "profile_scores": [
+      {
+        "genre": "Children",
+        "score": 4.7895
+      },
+      {
+        "genre": "Musical",
+        "score": 4.7333
+      },
+      {
+        "genre": "Animation",
+        "score": 4.7143
+      },
+      {
+        "genre": "War",
+        "score": 4.7
+      },
+      {
+        "genre": "Western",
+        "score": 4.5
+      }
+    ],
+    "recommendations": [
+      {
+        "movie_id": 1907,
+        "title": "Mulan (1998)",
+        "year": 1998,
+        "genres": "Adventure, Animation, Children, Comedy, Drama, Musical, Romance",
+        "score": 0.684507,
+        "content_score": 0.681823,
+        "cluster_score": 0.690769,
+        "matched_genres": [
+          "Children",
+          "Musical",
+          "Animation"
+        ],
+        "reason": "Filme indicado porque combina com Children, Musical, Animation e teve reforco pelo comportamento do cluster 1."
+      },
+      {
+        "movie_id": 4306,
+        "title": "Shrek (2001)",
+        "year": 2001,
+        "genres": "Adventure, Animation, Children, Comedy, Fantasy, Romance",
+        "score": 0.661335,
+        "content_score": 0.623299,
+        "cluster_score": 0.750085,
+        "matched_genres": [
+          "Children",
+          "Animation"
+        ],
+        "reason": "Filme indicado porque combina com Children, Animation e teve reforco pelo comportamento do cluster 1."
+      },
+      {
+        "movie_id": 6350,
+        "title": "Laputa: Castle in the Sky (Tenkû no shiro Rapyuta) (1986)",
+        "year": 1986,
+        "genres": "Action, Adventure, Animation, Children, Fantasy, Sci-Fi",
+        "score": 0.660768,
+        "content_score": 0.622417,
+        "cluster_score": 0.750256,
+        "matched_genres": [
+          "Children",
+          "Animation"
+        ],
+        "reason": "Filme indicado porque combina com Children, Animation e teve reforco pelo comportamento do cluster 1."
+      },
+      {
+        "movie_id": 588,
+        "title": "Aladdin (1992)",
+        "year": 1992,
+        "genres": "Adventure, Animation, Children, Comedy, Musical",
+        "score": 0.655667,
+        "content_score": 0.582437,
+        "cluster_score": 0.826535,
+        "matched_genres": [
+          "Children",
+          "Musical",
+          "Animation"
+        ],
+        "reason": "Filme indicado porque combina com Children, Musical, Animation e teve reforco pelo comportamento do cluster 1."
+      },
+      {
+        "movie_id": 8360,
+        "title": "Shrek 2 (2004)",
+        "year": 2004,
+        "genres": "Adventure, Animation, Children, Comedy, Musical, Romance",
+        "score": 0.65033,
+        "content_score": 0.632559,
+        "cluster_score": 0.691795,
+        "matched_genres": [
+          "Children",
+          "Musical",
+          "Animation"
+        ],
+        "reason": "Filme indicado porque combina com Children, Musical, Animation e teve reforco pelo comportamento do cluster 1."
+      },
+      {
+        "movie_id": 49530,
+        "title": "Blood Diamond (2006)",
+        "year": 2006,
+        "genres": "Action, Adventure, Crime, Drama, Thriller, War",
+        "score": 0.646278,
+        "content_score": 0.613992,
+        "cluster_score": 0.721612,
+        "matched_genres": [
+          "War"
+        ],
+        "reason": "Filme indicado porque combina com War e teve reforco pelo comportamento do cluster 1."
+      },
+      {
+        "movie_id": 79132,
+        "title": "Inception (2010)",
+        "year": 2010,
+        "genres": "Action, Crime, Drama, Mystery, Sci-Fi, Thriller, IMAX",
+        "score": 0.640102,
+        "content_score": 0.559011,
+        "cluster_score": 0.829314,
+        "matched_genres": [],
+        "reason": "Filme indicado porque combina com o perfil geral do usuario e teve reforco pelo comportamento do cluster 1."
+      },
+      {
+        "movie_id": 60069,
+        "title": "WALL·E (2008)",
+        "year": 2008,
+        "genres": "Adventure, Animation, Children, Romance, Sci-Fi",
+        "score": 0.634327,
+        "content_score": 0.573288,
+        "cluster_score": 0.776752,
+        "matched_genres": [
+          "Children",
+          "Animation"
+        ],
+        "reason": "Filme indicado porque combina com Children, Animation e teve reforco pelo comportamento do cluster 1."
+      },
+      {
+        "movie_id": 91542,
+        "title": "Sherlock Holmes: A Game of Shadows (2011)",
+        "year": 2011,
+        "genres": "Action, Adventure, Comedy, Crime, Mystery, Thriller",
+        "score": 0.631405,
+        "content_score": 0.602593,
+        "cluster_score": 0.698632,
+        "matched_genres": [],
+        "reason": "Filme indicado porque combina com o perfil geral do usuario e teve reforco pelo comportamento do cluster 1."
+      },
+      {
+        "movie_id": 1223,
+        "title": "Grand Day Out with Wallace and Gromit, A (1989)",
+        "year": 1989,
+        "genres": "Adventure, Animation, Children, Comedy, Sci-Fi",
+        "score": 0.630986,
+        "content_score": 0.571299,
+        "cluster_score": 0.770256,
+        "matched_genres": [
+          "Children",
+          "Animation"
+        ],
+        "reason": "Filme indicado porque combina com Children, Animation e teve reforco pelo comportamento do cluster 1."
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": 1907,
+      "title": "Mulan (1998)",
+      "year": 1998,
+      "genres": "Adventure, Animation, Children, Comedy, Drama, Musical, Romance",
+      "score": 0.684507,
+      "content_score": 0.681823,
+      "cluster_score": 0.690769,
+      "matched_genres": [
+        "Children",
+        "Musical",
+        "Animation"
+      ],
+      "reason": "Filme indicado porque combina com Children, Musical, Animation e teve reforco pelo comportamento do cluster 1."
+    },
+    {
+      "movie_id": 4306,
+      "title": "Shrek (2001)",
+      "year": 2001,
+      "genres": "Adventure, Animation, Children, Comedy, Fantasy, Romance",
+      "score": 0.661335,
+      "content_score": 0.623299,
+      "cluster_score": 0.750085,
+      "matched_genres": [
+        "Children",
+        "Animation"
+      ],
+      "reason": "Filme indicado porque combina com Children, Animation e teve reforco pelo comportamento do cluster 1."
+    },
+    {
+      "movie_id": 6350,
+      "title": "Laputa: Castle in the Sky (Tenkû no shiro Rapyuta) (1986)",
+      "year": 1986,
+      "genres": "Action, Adventure, Animation, Children, Fantasy, Sci-Fi",
+      "score": 0.660768,
+      "content_score": 0.622417,
+      "cluster_score": 0.750256,
+      "matched_genres": [
+        "Children",
+        "Animation"
+      ],
+      "reason": "Filme indicado porque combina com Children, Animation e teve reforco pelo comportamento do cluster 1."
+    },
+    {
+      "movie_id": 588,
+      "title": "Aladdin (1992)",
+      "year": 1992,
+      "genres": "Adventure, Animation, Children, Comedy, Musical",
+      "score": 0.655667,
+      "content_score": 0.582437,
+      "cluster_score": 0.826535,
+      "matched_genres": [
+        "Children",
+        "Musical",
+        "Animation"
+      ],
+      "reason": "Filme indicado porque combina com Children, Musical, Animation e teve reforco pelo comportamento do cluster 1."
+    },
+    {
+      "movie_id": 8360,
+      "title": "Shrek 2 (2004)",
+      "year": 2004,
+      "genres": "Adventure, Animation, Children, Comedy, Musical, Romance",
+      "score": 0.65033,
+      "content_score": 0.632559,
+      "cluster_score": 0.691795,
+      "matched_genres": [
+        "Children",
+        "Musical",
+        "Animation"
+      ],
+      "reason": "Filme indicado porque combina com Children, Musical, Animation e teve reforco pelo comportamento do cluster 1."
+    },
+    {
+      "movie_id": 49530,
+      "title": "Blood Diamond (2006)",
+      "year": 2006,
+      "genres": "Action, Adventure, Crime, Drama, Thriller, War",
+      "score": 0.646278,
+      "content_score": 0.613992,
+      "cluster_score": 0.721612,
+      "matched_genres": [
+        "War"
+      ],
+      "reason": "Filme indicado porque combina com War e teve reforco pelo comportamento do cluster 1."
+    },
+    {
+      "movie_id": 79132,
+      "title": "Inception (2010)",
+      "year": 2010,
+      "genres": "Action, Crime, Drama, Mystery, Sci-Fi, Thriller, IMAX",
+      "score": 0.640102,
+      "content_score": 0.559011,
+      "cluster_score": 0.829314,
+      "matched_genres": [],
+      "reason": "Filme indicado porque combina com o perfil geral do usuario e teve reforco pelo comportamento do cluster 1."
+    },
+    {
+      "movie_id": 60069,
+      "title": "WALL·E (2008)",
+      "year": 2008,
+      "genres": "Adventure, Animation, Children, Romance, Sci-Fi",
+      "score": 0.634327,
+      "content_score": 0.573288,
+      "cluster_score": 0.776752,
+      "matched_genres": [
+        "Children",
+        "Animation"
+      ],
+      "reason": "Filme indicado porque combina com Children, Animation e teve reforco pelo comportamento do cluster 1."
+    },
+    {
+      "movie_id": 91542,
+      "title": "Sherlock Holmes: A Game of Shadows (2011)",
+      "year": 2011,
+      "genres": "Action, Adventure, Comedy, Crime, Mystery, Thriller",
+      "score": 0.631405,
+      "content_score": 0.602593,
+      "cluster_score": 0.698632,
+      "matched_genres": [],
+      "reason": "Filme indicado porque combina com o perfil geral do usuario e teve reforco pelo comportamento do cluster 1."
+    },
+    {
+      "movie_id": 1223,
+      "title": "Grand Day Out with Wallace and Gromit, A (1989)",
+      "year": 1989,
+      "genres": "Adventure, Animation, Children, Comedy, Sci-Fi",
+      "score": 0.630986,
+      "content_score": 0.571299,
+      "cluster_score": 0.770256,
+      "matched_genres": [
+        "Children",
+        "Animation"
+      ],
+      "reason": "Filme indicado porque combina com Children, Animation e teve reforco pelo comportamento do cluster 1."
+    }
+  ]
+}

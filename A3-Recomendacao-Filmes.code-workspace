@@ -1,0 +1,26 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "php.validate.enable": true,
+    "files.exclude": {
+      "**/.DS_Store": true,
+      "**/data": true,
+      "**/docs": true,
+      "**/results": true,
+      "**/public/media": true,
+      "**/*.pdf": true,
+      "**/*.sqlite": true,
+      "**/*.zip": true
+    },
+    "search.exclude": {
+      "**/data": true,
+      "**/docs": true,
+      "**/results": true,
+      "**/public/media": true
+    }
+  }
+}

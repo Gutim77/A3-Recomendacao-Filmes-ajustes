@@ -1,0 +1,301 @@
+{
+    "dataset": {
+        "fonte": "MovieLens Latest Small",
+        "banco_de_dados": "app.sqlite",
+        "usuarios": 610,
+        "filmes_considerados": 1297,
+        "avaliacoes_treino": 54560,
+        "avaliacoes_teste": 13338,
+        "media_avaliacao_treino": 3.6238,
+        "media_avaliacao_teste": 3.6199,
+        "media_avaliacoes_por_usuario": 89.44,
+        "filtro_minimo_usuario": 20,
+        "filtro_minimo_filme": 20
+    },
+    "model": {
+        "abordagem": "Conexionista com agrupamento K-Means e recomendação híbrida por gênero",
+        "melhor_k": 4,
+        "silhouette_por_k": {
+            "3": 0.1295,
+            "4": 0.1379,
+            "5": 0.0967,
+            "6": 0.1045
+        },
+        "silhouette_final": 0.1379,
+        "top_n": 10,
+        "pesos": {
+            "conteudo": 0.7,
+            "cluster": 0.3
+        }
+    },
+    "metrics": {
+        "precision_at_10": 0.0359,
+        "recall_at_10": 0.0321,
+        "f1_at_10": 0.0339,
+        "hit_rate_at_10": 0.2668,
+        "coverage": 0.1727,
+        "usuarios_avaliados": 596
+    },
+    "clusters": [
+        {
+            "cluster": 0,
+            "usuarios": 160,
+            "percentual_usuarios": 26.23,
+            "top_generos": [
+                {
+                    "genre": "Drama",
+                    "score": 4.1797
+                },
+                {
+                    "genre": "Crime",
+                    "score": 4.1499
+                },
+                {
+                    "genre": "Thriller",
+                    "score": 4.0776
+                },
+                {
+                    "genre": "Sci-Fi",
+                    "score": 4.0533
+                },
+                {
+                    "genre": "Action",
+                    "score": 4.0391
+                }
+            ],
+            "representative_movies": [
+                {
+                    "movie_id": 2571,
+                    "title": "Matrix, The (1999)",
+                    "year": 1999,
+                    "genres": "Action, Sci-Fi, Thriller",
+                    "score": 0.929492,
+                    "mean": 4.5593,
+                    "count": 59
+                },
+                {
+                    "movie_id": 318,
+                    "title": "Shawshank Redemption, The (1994)",
+                    "year": 1994,
+                    "genres": "Crime, Drama",
+                    "score": 0.901045,
+                    "mean": 4.6146,
+                    "count": 48
+                },
+                {
+                    "movie_id": 2959,
+                    "title": "Fight Club (1999)",
+                    "year": 1999,
+                    "genres": "Action, Crime, Drama, Thriller",
+                    "score": 0.884349,
+                    "mean": 4.6585,
+                    "count": 41
+                },
+                {
+                    "movie_id": 296,
+                    "title": "Pulp Fiction (1994)",
+                    "year": 1994,
+                    "genres": "Comedy, Crime, Drama, Thriller",
+                    "score": 0.864511,
+                    "mean": 4.5769,
+                    "count": 39
+                }
+            ]
+        },
+        {
+            "cluster": 1,
+            "usuarios": 6,
+            "percentual_usuarios": 0.98,
+            "top_generos": [
+                {
+                    "genre": "Thriller",
+                    "score": 4.275
+                },
+                {
+                    "genre": "Drama",
+                    "score": 4.2655
+                },
+                {
+                    "genre": "Sci-Fi",
+                    "score": 4.1742
+                },
+                {
+                    "genre": "Action",
+                    "score": 4.1638
+                },
+                {
+                    "genre": "Adventure",
+                    "score": 3.9954
+                }
+            ],
+            "representative_movies": [
+                {
+                    "movie_id": 260,
+                    "title": "Star Wars: Episode IV - A New Hope (1977)",
+                    "year": 1977,
+                    "genres": "Action, Adventure, Sci-Fi",
+                    "score": 1,
+                    "mean": 5,
+                    "count": 3
+                },
+                {
+                    "movie_id": 1198,
+                    "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+                    "year": 1981,
+                    "genres": "Action, Adventure",
+                    "score": 0.973333,
+                    "mean": 4.8333,
+                    "count": 3
+                },
+                {
+                    "movie_id": 79132,
+                    "title": "Inception (2010)",
+                    "year": 2010,
+                    "genres": "Action, Crime, Drama, Mystery, Sci-Fi, Thriller, IMAX",
+                    "score": 0.973333,
+                    "mean": 4.8333,
+                    "count": 3
+                },
+                {
+                    "movie_id": 4993,
+                    "title": "Lord of the Rings: The Fellowship of the Ring, The (2001)",
+                    "year": 2001,
+                    "genres": "Adventure, Fantasy",
+                    "score": 0.946667,
+                    "mean": 4.6667,
+                    "count": 3
+                }
+            ]
+        },
+        {
+            "cluster": 2,
+            "usuarios": 163,
+            "percentual_usuarios": 26.72,
+            "top_generos": [
+                {
+                    "genre": "Drama",
+                    "score": 3.2786
+                },
+                {
+                    "genre": "Comedy",
+                    "score": 3.1097
+                },
+                {
+                    "genre": "Romance",
+                    "score": 3.011
+                },
+                {
+                    "genre": "Crime",
+                    "score": 2.9619
+                },
+                {
+                    "genre": "Thriller",
+                    "score": 2.9617
+                }
+            ],
+            "representative_movies": [
+                {
+                    "movie_id": 318,
+                    "title": "Shawshank Redemption, The (1994)",
+                    "year": 1994,
+                    "genres": "Crime, Drama",
+                    "score": 0.799192,
+                    "mean": 3.9722,
+                    "count": 54
+                },
+                {
+                    "movie_id": 296,
+                    "title": "Pulp Fiction (1994)",
+                    "year": 1994,
+                    "genres": "Comedy, Crime, Drama, Thriller",
+                    "score": 0.783983,
+                    "mean": 3.8393,
+                    "count": 56
+                },
+                {
+                    "movie_id": 356,
+                    "title": "Forrest Gump (1994)",
+                    "year": 1994,
+                    "genres": "Comedy, Drama, Romance, War",
+                    "score": 0.772121,
+                    "mean": 3.5758,
+                    "count": 66
+                },
+                {
+                    "movie_id": 247,
+                    "title": "Heavenly Creatures (1994)",
+                    "year": 1994,
+                    "genres": "Crime, Drama",
+                    "score": 0.772121,
+                    "mean": 4.75,
+                    "count": 4
+                }
+            ]
+        },
+        {
+            "cluster": 3,
+            "usuarios": 281,
+            "percentual_usuarios": 46.07,
+            "top_generos": [
+                {
+                    "genre": "War",
+                    "score": 3.9623
+                },
+                {
+                    "genre": "Drama",
+                    "score": 3.8937
+                },
+                {
+                    "genre": "Crime",
+                    "score": 3.8297
+                },
+                {
+                    "genre": "Romance",
+                    "score": 3.8169
+                },
+                {
+                    "genre": "Mystery",
+                    "score": 3.8001
+                }
+            ],
+            "representative_movies": [
+                {
+                    "movie_id": 318,
+                    "title": "Shawshank Redemption, The (1994)",
+                    "year": 1994,
+                    "genres": "Crime, Drama",
+                    "score": 0.899762,
+                    "mean": 4.5,
+                    "count": 151
+                },
+                {
+                    "movie_id": 356,
+                    "title": "Forrest Gump (1994)",
+                    "year": 1994,
+                    "genres": "Comedy, Drama, Romance, War",
+                    "score": 0.886667,
+                    "mean": 4.2917,
+                    "count": 168
+                },
+                {
+                    "movie_id": 593,
+                    "title": "Silence of the Lambs, The (1991)",
+                    "year": 1991,
+                    "genres": "Crime, Horror, Thriller",
+                    "score": 0.865386,
+                    "mean": 4.3521,
+                    "count": 142
+                },
+                {
+                    "movie_id": 296,
+                    "title": "Pulp Fiction (1994)",
+                    "year": 1994,
+                    "genres": "Comedy, Crime, Drama, Thriller",
+                    "score": 0.858658,
+                    "mean": 4.2208,
+                    "count": 154
+                }
+            ]
+        }
+    ]
+}
